@@ -53,9 +53,10 @@ Tandem repeat sequence composition and motif analysis:
 #### `Figure3.ipynb`
 Pathogenic TR enrichment and variant prioritization:
 - **Panel A**: Cumulative distribution function comparing allele length standard deviation between all loci and disease-associated loci
-- **Panel B**: Forest plot showing odds ratios for multiple TR variation metrics and their association with pathogenic TRs
+- **Panel B**: Forest plot showing odds ratios for multiple TR variation metrics and their association with pathogenic STRs
 - **Panel C**: Strip plots showing pathogenic TR enrichment by specific motifs (CAG, CCG, etc.)
 - **Panel D**: Replication of enrichment analysis across different population groups (AFR, AMR, EUR, EAS, SAS)
+- **Panel E**: Assocation of multiple TR variation metrics for regulatory STRs
 
 #### `Figure4.ipynb`
 Genomic context and case studies:
@@ -63,7 +64,7 @@ Genomic context and case studies:
 - **Panel B**: GWAS locus analysis for Fuchs Corneal Dystrophy, Intellectual Disability, and Downbeat Nystagmus
 - **Panel C**: Prioritization swimlane plot for HD case (HTT CAG expansion) without filtering
 - **Panel D**: Prioritization swimlane plot for HD case (HTT CAG expansion) with filtering
-- **Panel E**: HPRC spike-in validation showing rank distribution of pathogenic TRs by genic region
+- **Panel E**: HPRC spike-in validation showing rank distribution of pathogenic STRs by genic region
 
 #### `Figure5.ipynb`
 EP400 case study (novel CAG expansion disorder):
